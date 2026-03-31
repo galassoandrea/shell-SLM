@@ -1,0 +1,6 @@
+unsloth
+gradio
+evaluate
+datasets
+transformers
+codebleu
