@@ -32,8 +32,8 @@ The fine-tuning pipeline consists in a series of steps:
 
 ## Quick Start
 
-**IMPORTANT**: The model is still under evaluation, so be carefull when using it and always verify its output! Evaluation results will be published here when ready.
+**IMPORTANT**: The model is still under evaluation, so be careful when using it and always verify its output! Evaluation results will be published here when ready.
 
 You can test the model on the HuggingFace space at the link: https://huggingface.co/spaces/andreagalasso99/shell-SLM.
 
-If you want to use the model for your experiments, you can follow the instructions provided on the model card of the HuggingFace model repository: https://huggingface.co/andreagalasso99/Qwen3.5-4B-NL2SH
+If you want to use the model in your experiments, you can follow the instructions provided on the model card of the HuggingFace model repository: https://huggingface.co/andreagalasso99/Qwen3.5-4B-NL2SH
